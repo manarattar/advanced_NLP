@@ -1,0 +1,3042 @@
+{
+  "Active-Passive Alternation": {
+    "instances": [
+      {
+        "test_id": 1,
+        "test_name": "Active-Passive Alternation",
+        "pair_id": 1,
+        "sentence": [
+          "The",
+          "chef",
+          "cooked",
+          "the",
+          "meal",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "cooked",
+        "target_index": 1,
+        "target_text": "chef",
+        "gold_label": "ARG0",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 2,
+        "test_name": "Active-Passive Alternation",
+        "pair_id": 1,
+        "sentence": [
+          "The",
+          "meal",
+          "was",
+          "cooked",
+          "by",
+          "the",
+          "chef",
+          "."
+        ],
+        "predicate_index": 3,
+        "predicate": "cooked",
+        "target_index": 6,
+        "target_text": "chef",
+        "gold_label": "ARG0",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "ARG1",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 3,
+        "test_name": "Active-Passive Alternation",
+        "pair_id": 2,
+        "sentence": [
+          "The",
+          "teacher",
+          "praised",
+          "the",
+          "student",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "praised",
+        "target_index": 1,
+        "target_text": "teacher",
+        "gold_label": "ARG0",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 4,
+        "test_name": "Active-Passive Alternation",
+        "pair_id": 2,
+        "sentence": [
+          "The",
+          "student",
+          "was",
+          "praised",
+          "by",
+          "the",
+          "teacher",
+          "."
+        ],
+        "predicate_index": 3,
+        "predicate": "praised",
+        "target_index": 6,
+        "target_text": "teacher",
+        "gold_label": "ARG0",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 5,
+        "test_name": "Active-Passive Alternation",
+        "pair_id": 3,
+        "sentence": [
+          "The",
+          "pilot",
+          "landed",
+          "the",
+          "plane",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "landed",
+        "target_index": 1,
+        "target_text": "pilot",
+        "gold_label": "ARG0",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 6,
+        "test_name": "Active-Passive Alternation",
+        "pair_id": 3,
+        "sentence": [
+          "The",
+          "plane",
+          "was",
+          "landed",
+          "by",
+          "the",
+          "pilot",
+          "."
+        ],
+        "predicate_index": 3,
+        "predicate": "landed",
+        "target_index": 6,
+        "target_text": "pilot",
+        "gold_label": "ARG0",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 7,
+        "test_name": "Active-Passive Alternation",
+        "pair_id": 4,
+        "sentence": [
+          "The",
+          "nurse",
+          "helped",
+          "the",
+          "patient",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "helped",
+        "target_index": 1,
+        "target_text": "nurse",
+        "gold_label": "ARG0",
+        "predicted_label": "ARG0",
+        "correct": true,
+        "predicted_labels_full": [
+          "O",
+          "ARG0",
+          "O",
+          "O",
+          "ARG2",
+          "O"
+        ]
+      },
+      {
+        "test_id": 8,
+        "test_name": "Active-Passive Alternation",
+        "pair_id": 4,
+        "sentence": [
+          "The",
+          "patient",
+          "was",
+          "helped",
+          "by",
+          "the",
+          "nurse",
+          "."
+        ],
+        "predicate_index": 3,
+        "predicate": "helped",
+        "target_index": 6,
+        "target_text": "nurse",
+        "gold_label": "ARG0",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 9,
+        "test_name": "Active-Passive Alternation",
+        "pair_id": 5,
+        "sentence": [
+          "The",
+          "artist",
+          "painted",
+          "the",
+          "wall",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "painted",
+        "target_index": 1,
+        "target_text": "artist",
+        "gold_label": "ARG0",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 10,
+        "test_name": "Active-Passive Alternation",
+        "pair_id": 5,
+        "sentence": [
+          "The",
+          "wall",
+          "was",
+          "painted",
+          "by",
+          "the",
+          "artist",
+          "."
+        ],
+        "predicate_index": 3,
+        "predicate": "painted",
+        "target_index": 6,
+        "target_text": "artist",
+        "gold_label": "ARG0",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 11,
+        "test_name": "Active-Passive Alternation",
+        "pair_id": 6,
+        "sentence": [
+          "The",
+          "farmer",
+          "fed",
+          "the",
+          "horse",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "fed",
+        "target_index": 1,
+        "target_text": "farmer",
+        "gold_label": "ARG0",
+        "predicted_label": "ARG0",
+        "correct": true,
+        "predicted_labels_full": [
+          "O",
+          "ARG0",
+          "O",
+          "O",
+          "ARG2",
+          "O"
+        ]
+      },
+      {
+        "test_id": 12,
+        "test_name": "Active-Passive Alternation",
+        "pair_id": 6,
+        "sentence": [
+          "The",
+          "horse",
+          "was",
+          "fed",
+          "by",
+          "the",
+          "farmer",
+          "."
+        ],
+        "predicate_index": 3,
+        "predicate": "fed",
+        "target_index": 6,
+        "target_text": "farmer",
+        "gold_label": "ARG0",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 13,
+        "test_name": "Active-Passive Alternation",
+        "pair_id": 7,
+        "sentence": [
+          "The",
+          "manager",
+          "hired",
+          "the",
+          "intern",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "hired",
+        "target_index": 1,
+        "target_text": "manager",
+        "gold_label": "ARG0",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "O",
+          "O",
+          "O",
+          "ARG1",
+          "O"
+        ]
+      },
+      {
+        "test_id": 14,
+        "test_name": "Active-Passive Alternation",
+        "pair_id": 7,
+        "sentence": [
+          "The",
+          "intern",
+          "was",
+          "hired",
+          "by",
+          "the",
+          "manager",
+          "."
+        ],
+        "predicate_index": 3,
+        "predicate": "hired",
+        "target_index": 6,
+        "target_text": "manager",
+        "gold_label": "ARG0",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 15,
+        "test_name": "Active-Passive Alternation",
+        "pair_id": 8,
+        "sentence": [
+          "The",
+          "mechanic",
+          "repaired",
+          "the",
+          "engine",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "repaired",
+        "target_index": 1,
+        "target_text": "mechanic",
+        "gold_label": "ARG0",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 16,
+        "test_name": "Active-Passive Alternation",
+        "pair_id": 8,
+        "sentence": [
+          "The",
+          "engine",
+          "was",
+          "repaired",
+          "by",
+          "the",
+          "mechanic",
+          "."
+        ],
+        "predicate_index": 3,
+        "predicate": "repaired",
+        "target_index": 6,
+        "target_text": "mechanic",
+        "gold_label": "ARG0",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 17,
+        "test_name": "Active-Passive Alternation",
+        "pair_id": 9,
+        "sentence": [
+          "The",
+          "writer",
+          "edited",
+          "the",
+          "article",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "edited",
+        "target_index": 1,
+        "target_text": "writer",
+        "gold_label": "ARG0",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 18,
+        "test_name": "Active-Passive Alternation",
+        "pair_id": 9,
+        "sentence": [
+          "The",
+          "article",
+          "was",
+          "edited",
+          "by",
+          "the",
+          "writer",
+          "."
+        ],
+        "predicate_index": 3,
+        "predicate": "edited",
+        "target_index": 6,
+        "target_text": "writer",
+        "gold_label": "ARG0",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 19,
+        "test_name": "Active-Passive Alternation",
+        "pair_id": 10,
+        "sentence": [
+          "The",
+          "guard",
+          "opened",
+          "the",
+          "gate",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "opened",
+        "target_index": 1,
+        "target_text": "guard",
+        "gold_label": "ARG0",
+        "predicted_label": "ARG1",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "ARG1",
+          "O",
+          "O",
+          "ARG1",
+          "O"
+        ]
+      },
+      {
+        "test_id": 20,
+        "test_name": "Active-Passive Alternation",
+        "pair_id": 10,
+        "sentence": [
+          "The",
+          "gate",
+          "was",
+          "opened",
+          "by",
+          "the",
+          "guard",
+          "."
+        ],
+        "predicate_index": 3,
+        "predicate": "opened",
+        "target_index": 6,
+        "target_text": "guard",
+        "gold_label": "ARG0",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "ARG1",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      }
+    ]
+  },
+  "Dative Alternation": {
+    "instances": [
+      {
+        "test_id": 21,
+        "test_name": "Dative Alternation",
+        "pair_id": 1,
+        "sentence": [
+          "The",
+          "coach",
+          "gave",
+          "Mia",
+          "a",
+          "trophy",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "gave",
+        "target_index": 3,
+        "target_text": "Mia",
+        "gold_label": "ARG2",
+        "predicted_label": "ARG2",
+        "correct": true,
+        "predicted_labels_full": [
+          "O",
+          "ARG0",
+          "O",
+          "ARG2",
+          "O",
+          "ARG1",
+          "O"
+        ]
+      },
+      {
+        "test_id": 22,
+        "test_name": "Dative Alternation",
+        "pair_id": 1,
+        "sentence": [
+          "The",
+          "coach",
+          "gave",
+          "a",
+          "trophy",
+          "to",
+          "Mia",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "gave",
+        "target_index": 6,
+        "target_text": "Mia",
+        "gold_label": "ARG2",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "ARG0",
+          "O",
+          "O",
+          "ARG1",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 23,
+        "test_name": "Dative Alternation",
+        "pair_id": 2,
+        "sentence": [
+          "The",
+          "uncle",
+          "sent",
+          "Liam",
+          "a",
+          "postcard",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "sent",
+        "target_index": 3,
+        "target_text": "Liam",
+        "gold_label": "ARG2",
+        "predicted_label": "ARG2",
+        "correct": true,
+        "predicted_labels_full": [
+          "O",
+          "ARG0",
+          "O",
+          "ARG2",
+          "O",
+          "ARG1",
+          "O"
+        ]
+      },
+      {
+        "test_id": 24,
+        "test_name": "Dative Alternation",
+        "pair_id": 2,
+        "sentence": [
+          "The",
+          "uncle",
+          "sent",
+          "a",
+          "postcard",
+          "to",
+          "Liam",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "sent",
+        "target_index": 6,
+        "target_text": "Liam",
+        "gold_label": "ARG2",
+        "predicted_label": "ARG2",
+        "correct": true,
+        "predicted_labels_full": [
+          "O",
+          "ARG0",
+          "O",
+          "O",
+          "ARG1",
+          "O",
+          "ARG2",
+          "O"
+        ]
+      },
+      {
+        "test_id": 25,
+        "test_name": "Dative Alternation",
+        "pair_id": 3,
+        "sentence": [
+          "The",
+          "chef",
+          "offered",
+          "Noah",
+          "a",
+          "dessert",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "offered",
+        "target_index": 3,
+        "target_text": "Noah",
+        "gold_label": "ARG2",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "ARG0",
+          "O",
+          "O",
+          "O",
+          "ARG1",
+          "O"
+        ]
+      },
+      {
+        "test_id": 26,
+        "test_name": "Dative Alternation",
+        "pair_id": 3,
+        "sentence": [
+          "The",
+          "chef",
+          "offered",
+          "a",
+          "dessert",
+          "to",
+          "Noah",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "offered",
+        "target_index": 6,
+        "target_text": "Noah",
+        "gold_label": "ARG2",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "ARG0",
+          "O",
+          "O",
+          "ARG1",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 27,
+        "test_name": "Dative Alternation",
+        "pair_id": 4,
+        "sentence": [
+          "The",
+          "teacher",
+          "read",
+          "Eva",
+          "a",
+          "story",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "read",
+        "target_index": 3,
+        "target_text": "Eva",
+        "gold_label": "ARG2",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "ARG0",
+          "O",
+          "O",
+          "O",
+          "ARG1",
+          "O"
+        ]
+      },
+      {
+        "test_id": 28,
+        "test_name": "Dative Alternation",
+        "pair_id": 4,
+        "sentence": [
+          "The",
+          "teacher",
+          "read",
+          "a",
+          "story",
+          "to",
+          "Eva",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "read",
+        "target_index": 6,
+        "target_text": "Eva",
+        "gold_label": "ARG2",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "ARG0",
+          "O",
+          "O",
+          "ARG1",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 29,
+        "test_name": "Dative Alternation",
+        "pair_id": 5,
+        "sentence": [
+          "The",
+          "neighbor",
+          "brought",
+          "Omar",
+          "a",
+          "ladder",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "brought",
+        "target_index": 3,
+        "target_text": "Omar",
+        "gold_label": "ARG2",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "ARG0",
+          "O",
+          "O",
+          "O",
+          "ARG1",
+          "O"
+        ]
+      },
+      {
+        "test_id": 30,
+        "test_name": "Dative Alternation",
+        "pair_id": 5,
+        "sentence": [
+          "The",
+          "neighbor",
+          "brought",
+          "a",
+          "ladder",
+          "to",
+          "Omar",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "brought",
+        "target_index": 6,
+        "target_text": "Omar",
+        "gold_label": "ARG2",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "ARG0",
+          "O",
+          "O",
+          "ARG1",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 31,
+        "test_name": "Dative Alternation",
+        "pair_id": 6,
+        "sentence": [
+          "The",
+          "librarian",
+          "lent",
+          "Sara",
+          "a",
+          "novel",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "lent",
+        "target_index": 3,
+        "target_text": "Sara",
+        "gold_label": "ARG2",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 32,
+        "test_name": "Dative Alternation",
+        "pair_id": 6,
+        "sentence": [
+          "The",
+          "librarian",
+          "lent",
+          "a",
+          "novel",
+          "to",
+          "Sara",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "lent",
+        "target_index": 6,
+        "target_text": "Sara",
+        "gold_label": "ARG2",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 33,
+        "test_name": "Dative Alternation",
+        "pair_id": 7,
+        "sentence": [
+          "The",
+          "director",
+          "showed",
+          "Nina",
+          "a",
+          "script",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "showed",
+        "target_index": 3,
+        "target_text": "Nina",
+        "gold_label": "ARG2",
+        "predicted_label": "ARG2",
+        "correct": true,
+        "predicted_labels_full": [
+          "O",
+          "ARG0",
+          "O",
+          "ARG2",
+          "O",
+          "ARG1",
+          "O"
+        ]
+      },
+      {
+        "test_id": 34,
+        "test_name": "Dative Alternation",
+        "pair_id": 7,
+        "sentence": [
+          "The",
+          "director",
+          "showed",
+          "a",
+          "script",
+          "to",
+          "Nina",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "showed",
+        "target_index": 6,
+        "target_text": "Nina",
+        "gold_label": "ARG2",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "ARG0",
+          "O",
+          "O",
+          "ARG1",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 35,
+        "test_name": "Dative Alternation",
+        "pair_id": 8,
+        "sentence": [
+          "The",
+          "clerk",
+          "handed",
+          "Iris",
+          "a",
+          "receipt",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "handed",
+        "target_index": 3,
+        "target_text": "Iris",
+        "gold_label": "ARG2",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "ARG0",
+          "O",
+          "O",
+          "O",
+          "ARG1",
+          "O"
+        ]
+      },
+      {
+        "test_id": 36,
+        "test_name": "Dative Alternation",
+        "pair_id": 8,
+        "sentence": [
+          "The",
+          "clerk",
+          "handed",
+          "a",
+          "receipt",
+          "to",
+          "Iris",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "handed",
+        "target_index": 6,
+        "target_text": "Iris",
+        "gold_label": "ARG2",
+        "predicted_label": "ARG2",
+        "correct": true,
+        "predicted_labels_full": [
+          "O",
+          "ARG0",
+          "O",
+          "O",
+          "ARG1",
+          "O",
+          "ARG2",
+          "O"
+        ]
+      },
+      {
+        "test_id": 37,
+        "test_name": "Dative Alternation",
+        "pair_id": 9,
+        "sentence": [
+          "The",
+          "captain",
+          "wrote",
+          "Leo",
+          "a",
+          "note",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "wrote",
+        "target_index": 3,
+        "target_text": "Leo",
+        "gold_label": "ARG2",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "ARG0",
+          "O",
+          "O",
+          "O",
+          "ARG1",
+          "O"
+        ]
+      },
+      {
+        "test_id": 38,
+        "test_name": "Dative Alternation",
+        "pair_id": 9,
+        "sentence": [
+          "The",
+          "captain",
+          "wrote",
+          "a",
+          "note",
+          "to",
+          "Leo",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "wrote",
+        "target_index": 6,
+        "target_text": "Leo",
+        "gold_label": "ARG2",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "ARG0",
+          "O",
+          "O",
+          "ARG1",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 39,
+        "test_name": "Dative Alternation",
+        "pair_id": 10,
+        "sentence": [
+          "The",
+          "vendor",
+          "sold",
+          "Rita",
+          "a",
+          "ticket",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "sold",
+        "target_index": 3,
+        "target_text": "Rita",
+        "gold_label": "ARG2",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "ARG0",
+          "O",
+          "O",
+          "O",
+          "ARG1",
+          "O"
+        ]
+      },
+      {
+        "test_id": 40,
+        "test_name": "Dative Alternation",
+        "pair_id": 10,
+        "sentence": [
+          "The",
+          "vendor",
+          "sold",
+          "a",
+          "ticket",
+          "to",
+          "Rita",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "sold",
+        "target_index": 6,
+        "target_text": "Rita",
+        "gold_label": "ARG2",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "ARG0",
+          "O",
+          "O",
+          "ARG1",
+          "O",
+          "O",
+          "O"
+        ]
+      }
+    ]
+  },
+  "Adjunct Role Classification": {
+    "instances": [
+      {
+        "test_id": 41,
+        "test_name": "Adjunct Role Classification",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "children",
+          "played",
+          "in",
+          "the",
+          "garden",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "played",
+        "target_index": 5,
+        "target_text": "garden",
+        "gold_label": "ARGM-LOC",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "ARG0",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 42,
+        "test_name": "Adjunct Role Classification",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "children",
+          "played",
+          "yesterday",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "played",
+        "target_index": 3,
+        "target_text": "yesterday",
+        "gold_label": "ARGM-TMP",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "ARG0",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 43,
+        "test_name": "Adjunct Role Classification",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "scientist",
+          "worked",
+          "in",
+          "the",
+          "laboratory",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "worked",
+        "target_index": 5,
+        "target_text": "laboratory",
+        "gold_label": "ARGM-LOC",
+        "predicted_label": "ARG1",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "ARG0",
+          "O",
+          "O",
+          "O",
+          "ARG1",
+          "O"
+        ]
+      },
+      {
+        "test_id": 44,
+        "test_name": "Adjunct Role Classification",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "scientist",
+          "worked",
+          "today",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "worked",
+        "target_index": 3,
+        "target_text": "today",
+        "gold_label": "ARGM-TMP",
+        "predicted_label": "ARGM-TMP",
+        "correct": true,
+        "predicted_labels_full": [
+          "O",
+          "ARG0",
+          "O",
+          "ARGM-TMP",
+          "O"
+        ]
+      },
+      {
+        "test_id": 45,
+        "test_name": "Adjunct Role Classification",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "tourists",
+          "waited",
+          "at",
+          "the",
+          "station",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "waited",
+        "target_index": 5,
+        "target_text": "station",
+        "gold_label": "ARGM-LOC",
+        "predicted_label": "ARG2",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "ARG1",
+          "O",
+          "O",
+          "O",
+          "ARG2",
+          "O"
+        ]
+      },
+      {
+        "test_id": 46,
+        "test_name": "Adjunct Role Classification",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "tourists",
+          "waited",
+          "overnight",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "waited",
+        "target_index": 3,
+        "target_text": "overnight",
+        "gold_label": "ARGM-TMP",
+        "predicted_label": "ARG1",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "ARG1",
+          "O",
+          "ARG1",
+          "O"
+        ]
+      },
+      {
+        "test_id": 47,
+        "test_name": "Adjunct Role Classification",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "dog",
+          "slept",
+          "under",
+          "the",
+          "table",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "slept",
+        "target_index": 5,
+        "target_text": "table",
+        "gold_label": "ARGM-LOC",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "ARG0",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 48,
+        "test_name": "Adjunct Role Classification",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "dog",
+          "slept",
+          "all",
+          "night",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "slept",
+        "target_index": 4,
+        "target_text": "night",
+        "gold_label": "ARGM-TMP",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "ARG0",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 49,
+        "test_name": "Adjunct Role Classification",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "family",
+          "ate",
+          "on",
+          "the",
+          "balcony",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "ate",
+        "target_index": 5,
+        "target_text": "balcony",
+        "gold_label": "ARGM-LOC",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "ARG0",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 50,
+        "test_name": "Adjunct Role Classification",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "family",
+          "ate",
+          "earlier",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "ate",
+        "target_index": 3,
+        "target_text": "earlier",
+        "gold_label": "ARGM-TMP",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "ARG0",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 51,
+        "test_name": "Adjunct Role Classification",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "speaker",
+          "paused",
+          "near",
+          "the",
+          "door",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "paused",
+        "target_index": 5,
+        "target_text": "door",
+        "gold_label": "ARGM-LOC",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 52,
+        "test_name": "Adjunct Role Classification",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "speaker",
+          "paused",
+          "later",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "paused",
+        "target_index": 3,
+        "target_text": "later",
+        "gold_label": "ARGM-TMP",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 53,
+        "test_name": "Adjunct Role Classification",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "students",
+          "studied",
+          "inside",
+          "the",
+          "library",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "studied",
+        "target_index": 5,
+        "target_text": "library",
+        "gold_label": "ARGM-LOC",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 54,
+        "test_name": "Adjunct Role Classification",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "students",
+          "studied",
+          "tonight",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "studied",
+        "target_index": 3,
+        "target_text": "tonight",
+        "gold_label": "ARGM-TMP",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 55,
+        "test_name": "Adjunct Role Classification",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "runner",
+          "stopped",
+          "beside",
+          "the",
+          "fountain",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "stopped",
+        "target_index": 5,
+        "target_text": "fountain",
+        "gold_label": "ARGM-LOC",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "ARG1",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 56,
+        "test_name": "Adjunct Role Classification",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "runner",
+          "stopped",
+          "momentarily",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "stopped",
+        "target_index": 3,
+        "target_text": "momentarily",
+        "gold_label": "ARGM-TMP",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "ARG1",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 57,
+        "test_name": "Adjunct Role Classification",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "workers",
+          "met",
+          "outside",
+          "the",
+          "factory",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "met",
+        "target_index": 5,
+        "target_text": "factory",
+        "gold_label": "ARGM-LOC",
+        "predicted_label": "ARG1",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "ARG0",
+          "O",
+          "O",
+          "O",
+          "ARG1",
+          "O"
+        ]
+      },
+      {
+        "test_id": 58,
+        "test_name": "Adjunct Role Classification",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "workers",
+          "met",
+          "Monday",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "met",
+        "target_index": 3,
+        "target_text": "Monday",
+        "gold_label": "ARGM-TMP",
+        "predicted_label": "ARGM-TMP",
+        "correct": true,
+        "predicted_labels_full": [
+          "O",
+          "ARG0",
+          "O",
+          "ARGM-TMP",
+          "O"
+        ]
+      },
+      {
+        "test_id": 59,
+        "test_name": "Adjunct Role Classification",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "couple",
+          "talked",
+          "by",
+          "the",
+          "river",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "talked",
+        "target_index": 5,
+        "target_text": "river",
+        "gold_label": "ARGM-LOC",
+        "predicted_label": "ARG2",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "ARG0",
+          "O",
+          "O",
+          "O",
+          "ARG2",
+          "O"
+        ]
+      },
+      {
+        "test_id": 60,
+        "test_name": "Adjunct Role Classification",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "couple",
+          "talked",
+          "afterward",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "talked",
+        "target_index": 3,
+        "target_text": "afterward",
+        "gold_label": "ARGM-TMP",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "ARG0",
+          "O",
+          "O",
+          "O"
+        ]
+      }
+    ]
+  },
+  "Instrument Identification": {
+    "instances": [
+      {
+        "test_id": 61,
+        "test_name": "Instrument Identification",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "chef",
+          "cut",
+          "the",
+          "bread",
+          "with",
+          "a",
+          "knife",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "cut",
+        "target_index": 7,
+        "target_text": "knife",
+        "gold_label": "ARGM-INS",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "ARG0",
+          "O",
+          "O",
+          "ARG1",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 62,
+        "test_name": "Instrument Identification",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "artist",
+          "painted",
+          "the",
+          "portrait",
+          "with",
+          "a",
+          "brush",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "painted",
+        "target_index": 7,
+        "target_text": "brush",
+        "gold_label": "ARGM-INS",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 63,
+        "test_name": "Instrument Identification",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "farmer",
+          "dug",
+          "the",
+          "hole",
+          "with",
+          "a",
+          "shovel",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "dug",
+        "target_index": 7,
+        "target_text": "shovel",
+        "gold_label": "ARGM-INS",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 64,
+        "test_name": "Instrument Identification",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "carpenter",
+          "hit",
+          "the",
+          "nail",
+          "with",
+          "a",
+          "hammer",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "hit",
+        "target_index": 7,
+        "target_text": "hammer",
+        "gold_label": "ARGM-INS",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "O",
+          "O",
+          "O",
+          "ARG1",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 65,
+        "test_name": "Instrument Identification",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "student",
+          "wrote",
+          "the",
+          "answer",
+          "with",
+          "a",
+          "pencil",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "wrote",
+        "target_index": 7,
+        "target_text": "pencil",
+        "gold_label": "ARGM-INS",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "ARG0",
+          "O",
+          "O",
+          "ARG1",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 66,
+        "test_name": "Instrument Identification",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "guard",
+          "opened",
+          "the",
+          "door",
+          "with",
+          "a",
+          "key",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "opened",
+        "target_index": 7,
+        "target_text": "key",
+        "gold_label": "ARGM-INS",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "ARG1",
+          "O",
+          "O",
+          "ARG1",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 67,
+        "test_name": "Instrument Identification",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "doctor",
+          "examined",
+          "the",
+          "patient",
+          "with",
+          "a",
+          "scanner",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "examined",
+        "target_index": 7,
+        "target_text": "scanner",
+        "gold_label": "ARGM-INS",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "ARG0",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 68,
+        "test_name": "Instrument Identification",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "child",
+          "drew",
+          "a",
+          "circle",
+          "with",
+          "a",
+          "crayon",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "drew",
+        "target_index": 7,
+        "target_text": "crayon",
+        "gold_label": "ARGM-INS",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "ARG0",
+          "O",
+          "O",
+          "ARG1",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 69,
+        "test_name": "Instrument Identification",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "worker",
+          "measured",
+          "the",
+          "board",
+          "with",
+          "a",
+          "ruler",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "measured",
+        "target_index": 7,
+        "target_text": "ruler",
+        "gold_label": "ARGM-INS",
+        "predicted_label": "ARG0",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "ARG0",
+          "O"
+        ]
+      },
+      {
+        "test_id": 70,
+        "test_name": "Instrument Identification",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "musician",
+          "played",
+          "the",
+          "melody",
+          "with",
+          "a",
+          "violin",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "played",
+        "target_index": 7,
+        "target_text": "violin",
+        "gold_label": "ARGM-INS",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "ARG0",
+          "O",
+          "O",
+          "ARG1",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 71,
+        "test_name": "Instrument Identification",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "surgeon",
+          "closed",
+          "the",
+          "wound",
+          "with",
+          "a",
+          "stapler",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "closed",
+        "target_index": 7,
+        "target_text": "stapler",
+        "gold_label": "ARGM-INS",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "ARG1",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 72,
+        "test_name": "Instrument Identification",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "janitor",
+          "cleaned",
+          "the",
+          "floor",
+          "with",
+          "a",
+          "mop",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "cleaned",
+        "target_index": 7,
+        "target_text": "mop",
+        "gold_label": "ARGM-INS",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "O",
+          "O",
+          "O",
+          "ARG1",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 73,
+        "test_name": "Instrument Identification",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "baker",
+          "mixed",
+          "the",
+          "dough",
+          "with",
+          "a",
+          "spoon",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "mixed",
+        "target_index": 7,
+        "target_text": "spoon",
+        "gold_label": "ARGM-INS",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 74,
+        "test_name": "Instrument Identification",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "tailor",
+          "trimmed",
+          "the",
+          "cloth",
+          "with",
+          "scissors",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "trimmed",
+        "target_index": 6,
+        "target_text": "scissors",
+        "gold_label": "ARGM-INS",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 75,
+        "test_name": "Instrument Identification",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "engineer",
+          "tightened",
+          "the",
+          "bolt",
+          "with",
+          "a",
+          "wrench",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "tightened",
+        "target_index": 7,
+        "target_text": "wrench",
+        "gold_label": "ARGM-INS",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "O",
+          "O",
+          "O",
+          "ARG1",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 76,
+        "test_name": "Instrument Identification",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "fisherman",
+          "caught",
+          "the",
+          "fish",
+          "with",
+          "a",
+          "net",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "caught",
+        "target_index": 7,
+        "target_text": "net",
+        "gold_label": "ARGM-INS",
+        "predicted_label": "ARG2",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "O",
+          "O",
+          "O",
+          "ARG1",
+          "O",
+          "O",
+          "ARG2",
+          "O"
+        ]
+      },
+      {
+        "test_id": 77,
+        "test_name": "Instrument Identification",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "reporter",
+          "recorded",
+          "the",
+          "interview",
+          "with",
+          "a",
+          "microphone",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "recorded",
+        "target_index": 7,
+        "target_text": "microphone",
+        "gold_label": "ARGM-INS",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 78,
+        "test_name": "Instrument Identification",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "photographer",
+          "captured",
+          "the",
+          "scene",
+          "with",
+          "a",
+          "camera",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "captured",
+        "target_index": 7,
+        "target_text": "camera",
+        "gold_label": "ARGM-INS",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "O",
+          "O",
+          "O",
+          "ARG1",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 79,
+        "test_name": "Instrument Identification",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "plumber",
+          "sealed",
+          "the",
+          "pipe",
+          "with",
+          "a",
+          "torch",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "sealed",
+        "target_index": 7,
+        "target_text": "torch",
+        "gold_label": "ARGM-INS",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 80,
+        "test_name": "Instrument Identification",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "programmer",
+          "entered",
+          "the",
+          "code",
+          "with",
+          "a",
+          "keyboard",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "entered",
+        "target_index": 7,
+        "target_text": "keyboard",
+        "gold_label": "ARGM-INS",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "O",
+          "O",
+          "O",
+          "ARG1",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      }
+    ]
+  },
+  "Predicate-Preposition Role Sensitivity": {
+    "instances": [
+      {
+        "test_id": 81,
+        "test_name": "Predicate-Preposition Role Sensitivity",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "manager",
+          "spoke",
+          "to",
+          "Daniel",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "spoke",
+        "target_index": 4,
+        "target_text": "Daniel",
+        "gold_label": "ARG2",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "ARG0",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 82,
+        "test_name": "Predicate-Preposition Role Sensitivity",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "manager",
+          "spoke",
+          "about",
+          "budget",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "spoke",
+        "target_index": 4,
+        "target_text": "budget",
+        "gold_label": "ARG1",
+        "predicted_label": "ARG1",
+        "correct": true,
+        "predicted_labels_full": [
+          "O",
+          "ARG0",
+          "O",
+          "O",
+          "ARG1",
+          "O"
+        ]
+      },
+      {
+        "test_id": 83,
+        "test_name": "Predicate-Preposition Role Sensitivity",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "writer",
+          "wrote",
+          "to",
+          "Clara",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "wrote",
+        "target_index": 4,
+        "target_text": "Clara",
+        "gold_label": "ARG2",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 84,
+        "test_name": "Predicate-Preposition Role Sensitivity",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "writer",
+          "wrote",
+          "about",
+          "history",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "wrote",
+        "target_index": 4,
+        "target_text": "history",
+        "gold_label": "ARG1",
+        "predicted_label": "ARGM-TMP",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "O",
+          "O",
+          "O",
+          "ARGM-TMP",
+          "O"
+        ]
+      },
+      {
+        "test_id": 85,
+        "test_name": "Predicate-Preposition Role Sensitivity",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "teacher",
+          "read",
+          "to",
+          "Jonah",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "read",
+        "target_index": 4,
+        "target_text": "Jonah",
+        "gold_label": "ARG2",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "ARG0",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 86,
+        "test_name": "Predicate-Preposition Role Sensitivity",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "teacher",
+          "read",
+          "about",
+          "dinosaurs",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "read",
+        "target_index": 4,
+        "target_text": "dinosaurs",
+        "gold_label": "ARG1",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "ARG0",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 87,
+        "test_name": "Predicate-Preposition Role Sensitivity",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "journalist",
+          "wrote",
+          "to",
+          "editor",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "wrote",
+        "target_index": 4,
+        "target_text": "editor",
+        "gold_label": "ARG2",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "ARG0",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 88,
+        "test_name": "Predicate-Preposition Role Sensitivity",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "journalist",
+          "wrote",
+          "about",
+          "economy",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "wrote",
+        "target_index": 4,
+        "target_text": "economy",
+        "gold_label": "ARG1",
+        "predicted_label": "ARG1",
+        "correct": true,
+        "predicted_labels_full": [
+          "O",
+          "ARG0",
+          "O",
+          "O",
+          "ARG1",
+          "O"
+        ]
+      },
+      {
+        "test_id": 89,
+        "test_name": "Predicate-Preposition Role Sensitivity",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "analyst",
+          "argued",
+          "with",
+          "Victor",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "argued",
+        "target_index": 4,
+        "target_text": "Victor",
+        "gold_label": "ARG2",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "ARG0",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 90,
+        "test_name": "Predicate-Preposition Role Sensitivity",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "analyst",
+          "argued",
+          "about",
+          "policy",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "argued",
+        "target_index": 4,
+        "target_text": "policy",
+        "gold_label": "ARG1",
+        "predicted_label": "ARG1",
+        "correct": true,
+        "predicted_labels_full": [
+          "O",
+          "ARG0",
+          "O",
+          "O",
+          "ARG1",
+          "O"
+        ]
+      },
+      {
+        "test_id": 91,
+        "test_name": "Predicate-Preposition Role Sensitivity",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "tourist",
+          "looked",
+          "at",
+          "map",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "looked",
+        "target_index": 4,
+        "target_text": "map",
+        "gold_label": "ARG1",
+        "predicted_label": "ARG1",
+        "correct": true,
+        "predicted_labels_full": [
+          "O",
+          "ARG0",
+          "O",
+          "O",
+          "ARG1",
+          "O"
+        ]
+      },
+      {
+        "test_id": 92,
+        "test_name": "Predicate-Preposition Role Sensitivity",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "tourist",
+          "looked",
+          "for",
+          "hotel",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "looked",
+        "target_index": 4,
+        "target_text": "hotel",
+        "gold_label": "ARG2",
+        "predicted_label": "ARG1",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "ARG0",
+          "O",
+          "O",
+          "ARG1",
+          "O"
+        ]
+      },
+      {
+        "test_id": 93,
+        "test_name": "Predicate-Preposition Role Sensitivity",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "scientist",
+          "talked",
+          "to",
+          "reporters",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "talked",
+        "target_index": 4,
+        "target_text": "reporters",
+        "gold_label": "ARG2",
+        "predicted_label": "ARG2",
+        "correct": true,
+        "predicted_labels_full": [
+          "O",
+          "ARG0",
+          "O",
+          "O",
+          "ARG2",
+          "O"
+        ]
+      },
+      {
+        "test_id": 94,
+        "test_name": "Predicate-Preposition Role Sensitivity",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "scientist",
+          "talked",
+          "about",
+          "climate",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "talked",
+        "target_index": 4,
+        "target_text": "climate",
+        "gold_label": "ARG1",
+        "predicted_label": "ARG1",
+        "correct": true,
+        "predicted_labels_full": [
+          "O",
+          "ARG0",
+          "O",
+          "O",
+          "ARG1",
+          "O"
+        ]
+      },
+      {
+        "test_id": 95,
+        "test_name": "Predicate-Preposition Role Sensitivity",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "captain",
+          "shouted",
+          "at",
+          "sailors",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "shouted",
+        "target_index": 4,
+        "target_text": "sailors",
+        "gold_label": "ARG2",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 96,
+        "test_name": "Predicate-Preposition Role Sensitivity",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "captain",
+          "shouted",
+          "about",
+          "danger",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "shouted",
+        "target_index": 4,
+        "target_text": "danger",
+        "gold_label": "ARG1",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 97,
+        "test_name": "Predicate-Preposition Role Sensitivity",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "student",
+          "listened",
+          "to",
+          "lecture",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "listened",
+        "target_index": 4,
+        "target_text": "lecture",
+        "gold_label": "ARG1",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "ARG0",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 98,
+        "test_name": "Predicate-Preposition Role Sensitivity",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "student",
+          "listened",
+          "for",
+          "signal",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "listened",
+        "target_index": 4,
+        "target_text": "signal",
+        "gold_label": "ARG2",
+        "predicted_label": "ARG1",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "ARG0",
+          "O",
+          "O",
+          "ARG1",
+          "O"
+        ]
+      },
+      {
+        "test_id": 99,
+        "test_name": "Predicate-Preposition Role Sensitivity",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "customer",
+          "paid",
+          "for",
+          "coffee",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "paid",
+        "target_index": 4,
+        "target_text": "coffee",
+        "gold_label": "ARG1",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "ARG0",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "test_id": 100,
+        "test_name": "Predicate-Preposition Role Sensitivity",
+        "pair_id": null,
+        "sentence": [
+          "The",
+          "customer",
+          "paid",
+          "to",
+          "vendor",
+          "."
+        ],
+        "predicate_index": 2,
+        "predicate": "paid",
+        "target_index": 4,
+        "target_text": "vendor",
+        "gold_label": "ARG2",
+        "predicted_label": "O",
+        "correct": false,
+        "predicted_labels_full": [
+          "O",
+          "ARG0",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      }
+    ]
+  }
+}

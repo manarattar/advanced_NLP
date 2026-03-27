@@ -1,0 +1,321 @@
+{
+  "summary": {
+    "total_tests": 5,
+    "total_instances": 100,
+    "total_correct": 64,
+    "total_failed": 36,
+    "overall_accuracy": 0.64,
+    "overall_failure_rate": 0.36
+  },
+  "tests": {
+    "Active-Passive Alternation": {
+      "total_instances": 20,
+      "correct_instances": 20,
+      "failed_instances": 0,
+      "accuracy": 1.0,
+      "failure_rate": 0.0,
+      "pair_level": {
+        "pair_total": 10,
+        "pair_correct": 10,
+        "pair_failure_rate": 0.0
+      },
+      "errors": []
+    },
+    "Dative Alternation": {
+      "total_instances": 20,
+      "correct_instances": 9,
+      "failed_instances": 11,
+      "accuracy": 0.45,
+      "failure_rate": 0.55,
+      "pair_level": {
+        "pair_total": 10,
+        "pair_correct": 2,
+        "pair_failure_rate": 0.8
+      },
+      "errors": [
+        {
+          "test_id": 21,
+          "pair_id": 1,
+          "target_text": "Mia",
+          "gold_label": "ARG2",
+          "predicted_label": "ARG1"
+        },
+        {
+          "test_id": 22,
+          "pair_id": 1,
+          "target_text": "Mia",
+          "gold_label": "ARG2",
+          "predicted_label": "O"
+        },
+        {
+          "test_id": 23,
+          "pair_id": 2,
+          "target_text": "Liam",
+          "gold_label": "ARG2",
+          "predicted_label": "ARG1"
+        },
+        {
+          "test_id": 25,
+          "pair_id": 3,
+          "target_text": "Noah",
+          "gold_label": "ARG2",
+          "predicted_label": "ARG1"
+        },
+        {
+          "test_id": 27,
+          "pair_id": 4,
+          "target_text": "Eva",
+          "gold_label": "ARG2",
+          "predicted_label": "ARG1"
+        },
+        {
+          "test_id": 29,
+          "pair_id": 5,
+          "target_text": "Omar",
+          "gold_label": "ARG2",
+          "predicted_label": "ARG1"
+        },
+        {
+          "test_id": 35,
+          "pair_id": 8,
+          "target_text": "Iris",
+          "gold_label": "ARG2",
+          "predicted_label": "ARG1"
+        },
+        {
+          "test_id": 37,
+          "pair_id": 9,
+          "target_text": "Leo",
+          "gold_label": "ARG2",
+          "predicted_label": "ARG1"
+        },
+        {
+          "test_id": 38,
+          "pair_id": 9,
+          "target_text": "Leo",
+          "gold_label": "ARG2",
+          "predicted_label": "O"
+        },
+        {
+          "test_id": 39,
+          "pair_id": 10,
+          "target_text": "Rita",
+          "gold_label": "ARG2",
+          "predicted_label": "ARG1"
+        },
+        {
+          "test_id": 40,
+          "pair_id": 10,
+          "target_text": "Rita",
+          "gold_label": "ARG2",
+          "predicted_label": "O"
+        }
+      ]
+    },
+    "Adjunct Role Classification": {
+      "total_instances": 20,
+      "correct_instances": 17,
+      "failed_instances": 3,
+      "accuracy": 0.85,
+      "failure_rate": 0.15,
+      "pair_level": null,
+      "errors": [
+        {
+          "test_id": 47,
+          "pair_id": null,
+          "target_text": "table",
+          "gold_label": "ARGM-LOC",
+          "predicted_label": "ARG2"
+        },
+        {
+          "test_id": 55,
+          "pair_id": null,
+          "target_text": "fountain",
+          "gold_label": "ARGM-LOC",
+          "predicted_label": "ARG2"
+        },
+        {
+          "test_id": 59,
+          "pair_id": null,
+          "target_text": "river",
+          "gold_label": "ARGM-LOC",
+          "predicted_label": "ARGM-MNR"
+        }
+      ]
+    },
+    "Instrument Identification": {
+      "total_instances": 20,
+      "correct_instances": 0,
+      "failed_instances": 20,
+      "accuracy": 0.0,
+      "failure_rate": 1.0,
+      "pair_level": null,
+      "errors": [
+        {
+          "test_id": 61,
+          "pair_id": null,
+          "target_text": "knife",
+          "gold_label": "ARGM-INS",
+          "predicted_label": "ARGM-MNR"
+        },
+        {
+          "test_id": 62,
+          "pair_id": null,
+          "target_text": "brush",
+          "gold_label": "ARGM-INS",
+          "predicted_label": "ARGM-MNR"
+        },
+        {
+          "test_id": 63,
+          "pair_id": null,
+          "target_text": "shovel",
+          "gold_label": "ARGM-INS",
+          "predicted_label": "ARGM-MNR"
+        },
+        {
+          "test_id": 64,
+          "pair_id": null,
+          "target_text": "hammer",
+          "gold_label": "ARGM-INS",
+          "predicted_label": "ARGM-MNR"
+        },
+        {
+          "test_id": 65,
+          "pair_id": null,
+          "target_text": "pencil",
+          "gold_label": "ARGM-INS",
+          "predicted_label": "ARGM-MNR"
+        },
+        {
+          "test_id": 66,
+          "pair_id": null,
+          "target_text": "key",
+          "gold_label": "ARGM-INS",
+          "predicted_label": "ARGM-MNR"
+        },
+        {
+          "test_id": 67,
+          "pair_id": null,
+          "target_text": "scanner",
+          "gold_label": "ARGM-INS",
+          "predicted_label": "ARGM-MNR"
+        },
+        {
+          "test_id": 68,
+          "pair_id": null,
+          "target_text": "crayon",
+          "gold_label": "ARGM-INS",
+          "predicted_label": "O"
+        },
+        {
+          "test_id": 69,
+          "pair_id": null,
+          "target_text": "ruler",
+          "gold_label": "ARGM-INS",
+          "predicted_label": "ARG2"
+        },
+        {
+          "test_id": 70,
+          "pair_id": null,
+          "target_text": "violin",
+          "gold_label": "ARGM-INS",
+          "predicted_label": "ARGM-MNR"
+        },
+        {
+          "test_id": 71,
+          "pair_id": null,
+          "target_text": "stapler",
+          "gold_label": "ARGM-INS",
+          "predicted_label": "ARGM-MNR"
+        },
+        {
+          "test_id": 72,
+          "pair_id": null,
+          "target_text": "mop",
+          "gold_label": "ARGM-INS",
+          "predicted_label": "ARGM-MNR"
+        },
+        {
+          "test_id": 73,
+          "pair_id": null,
+          "target_text": "spoon",
+          "gold_label": "ARGM-INS",
+          "predicted_label": "ARGM-MNR"
+        },
+        {
+          "test_id": 74,
+          "pair_id": null,
+          "target_text": "scissors",
+          "gold_label": "ARGM-INS",
+          "predicted_label": "ARGM-MNR"
+        },
+        {
+          "test_id": 75,
+          "pair_id": null,
+          "target_text": "wrench",
+          "gold_label": "ARGM-INS",
+          "predicted_label": "ARGM-MNR"
+        },
+        {
+          "test_id": 76,
+          "pair_id": null,
+          "target_text": "net",
+          "gold_label": "ARGM-INS",
+          "predicted_label": "ARGM-MNR"
+        },
+        {
+          "test_id": 77,
+          "pair_id": null,
+          "target_text": "microphone",
+          "gold_label": "ARGM-INS",
+          "predicted_label": "O"
+        },
+        {
+          "test_id": 78,
+          "pair_id": null,
+          "target_text": "camera",
+          "gold_label": "ARGM-INS",
+          "predicted_label": "ARGM-MNR"
+        },
+        {
+          "test_id": 79,
+          "pair_id": null,
+          "target_text": "torch",
+          "gold_label": "ARGM-INS",
+          "predicted_label": "ARGM-MNR"
+        },
+        {
+          "test_id": 80,
+          "pair_id": null,
+          "target_text": "keyboard",
+          "gold_label": "ARGM-INS",
+          "predicted_label": "ARGM-MNR"
+        }
+      ]
+    },
+    "Predicate-Preposition Role Sensitivity": {
+      "total_instances": 20,
+      "correct_instances": 18,
+      "failed_instances": 2,
+      "accuracy": 0.9,
+      "failure_rate": 0.1,
+      "pair_level": null,
+      "errors": [
+        {
+          "test_id": 92,
+          "pair_id": null,
+          "target_text": "hotel",
+          "gold_label": "ARG2",
+          "predicted_label": "ARG1"
+        },
+        {
+          "test_id": 98,
+          "pair_id": null,
+          "target_text": "signal",
+          "gold_label": "ARG2",
+          "predicted_label": "ARG1"
+        }
+      ]
+    }
+  }
+}
